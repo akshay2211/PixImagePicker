@@ -2,6 +2,9 @@
 
 # Pix (WhatsApp Style Image and Video Picker)
 
+> [!TIP]
+> **New from the author** — [**Foyer**](https://github.com/akshay2211/Foyer), a quiet, text-first Android launcher with a fully on-device AI assistant. Open source (GPL-3.0) and free on [Google Play](https://play.google.com/store/apps/details?id=com.foyerlauncher.foyer).
+
 Pix is a WhatsApp image picker replica. with this you can integrate a image picker just like WhatsApp.
 
 [![Android Weekly](https://img.shields.io/badge/Featured%20in%20androidweekly.net-Issue%20%23476-blue.svg?style=flat-square)](https://androidweekly.net/issues/issue-476)
